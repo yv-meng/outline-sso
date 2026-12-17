@@ -1,5 +1,5 @@
 [Unit]
-Description=KIT_VERSION
+Description=Outline SSO Gateway
 After=network.target
 
 [Service]

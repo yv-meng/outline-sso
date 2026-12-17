@@ -3,10 +3,11 @@
 用法：python3 generate.py --app wekan-sso --name "Wekan SSO Gateway" --adapter wekan --upstream http://127.0.0.1:3000
 """
 
-import bz2
+import io
 import json
 import shutil
 import sys
+import tarfile
 import time
 from pathlib import Path
 
@@ -45,12 +46,13 @@ def main() -> int:
     adapter = args.get("adapter", "wekan")
     upstream = args.get("upstream", "http://127.0.0.1:3000")
     repo = args.get("repo", "https://github.com/yv-meng/wekan-sso")
+    version = args.get("version", "1.0.0")
     app_dir = ROOT / "tos-apps" / app_id
     preserve = {}
-    for name in ("CHANGELOG.md", "CONTRACT.md", "KIT_VERSION"):
-        path = app_dir / name
+    for fname in ("CHANGELOG.md", "CONTRACT.md", "KIT_VERSION"):
+        path = app_dir / fname
         if path.is_file():
-            preserve[name] = path.read_text(encoding="utf-8")
+            preserve[fname] = path.read_text(encoding="utf-8")
     if app_dir.exists():
         shutil.rmtree(app_dir)
     (app_dir / "bin" / "adapters").mkdir(parents=True)
@@ -85,7 +87,7 @@ def main() -> int:
         "width": 1180,
         "height": 680,
         "help": repo,
-        "version": "1.0.0",
+        "version": version,
         "beta": False,
         "low_version": "7.0",
         "category": ["Utilities"],
@@ -112,7 +114,7 @@ def main() -> int:
     write(
         app_dir / "DEBIAN" / "control",
         f"""Package: {app_id}
-Version: 1.0.0
+Version: {version}
 Section: utils
 Priority: optional
 Architecture: amd64
@@ -128,10 +130,22 @@ Description: {name} for TOS
 set -e
 APP_ID={app_id}
 APP_DIR=/usr/local/$APP_ID
-mkdir -p "$APP_DIR/data" "$APP_DIR/logs" /var/api
-chown -R $APP_ID:$APP_ID "$APP_DIR/data" "$APP_DIR/logs" 2>/dev/null || true
+mkdir -p "$APP_DIR/data" "$APP_DIR/logs" /var/api 2>/dev/null || true
+chown -R $APP_ID:$APP_ID "$APP_DIR" /var/api 2>/dev/null || true
 chmod 750 "$APP_DIR/data" "$APP_DIR/logs" 2>/dev/null || true
-if command -v systemctl >/dev/null 2>&1; then systemctl daemon-reload || true; fi
+if [ -f "$APP_DIR/webui.bz2" ]; then
+  (cd "$APP_DIR" && tar -xjf webui.bz2 2>/dev/null) || true
+fi
+case "$1" in
+  configure)
+    if command -v systemctl >/dev/null 2>&1; then
+      systemctl daemon-reload 2>/dev/null || true
+      systemctl enable "$APP_ID.service" 2>/dev/null || true
+      systemctl start "$APP_ID.service" 2>/dev/null || true
+    fi
+    ;;
+  *) ;;
+esac
 exit 0
 """,
     )
@@ -140,11 +154,34 @@ exit 0
         f"""#!/bin/sh
 set -e
 APP_ID={app_id}
-if command -v systemctl >/dev/null 2>&1; then
-  systemctl stop "$APP_ID" 2>/dev/null || true
-  systemctl disable "$APP_ID" 2>/dev/null || true
+case "$1" in
+  remove|deconfigure)
+    pkill -u "$APP_ID" 2>/dev/null || true
+    sleep 1
+    if command -v systemctl >/dev/null 2>&1; then
+      systemctl stop "$APP_ID.service" 2>/dev/null || true
+      systemctl disable "$APP_ID.service" 2>/dev/null || true
+    fi
+    ;;
+  upgrade|failed-upgrade)
+    ;;
+  *) ;;
+esac
+exit 0
+""",
+    )
+    write(
+        app_dir / "DEBIAN" / "postrm",
+        f"""#!/bin/sh
+set -e
+APP_ID={app_id}
+if [ "$1" = "purge" ]; then
+  rm -rf "/usr/local/$APP_ID" 2>/dev/null || true
+  rm -f "/var/api/$APP_ID.sock" 2>/dev/null || true
 fi
-rm -f "/var/api/$APP_ID.sock" 2>/dev/null || true
+if command -v systemctl >/dev/null 2>&1; then
+  systemctl daemon-reload 2>/dev/null || true
+fi
 exit 0
 """,
     )
@@ -189,7 +226,11 @@ exec /usr/bin/python3 /usr/local/{app_id}/bin/gateway_server.py --app {app_id} -
     webui = (KIT / "webui" / "index.html").read_text(encoding="utf-8")
     webui = webui.replace("__APP_ID__", app_id).replace("__APP_NAME__", name).replace("__UPSTREAM__", upstream).replace("__ADAPTER__", adapter)
     write(app_dir / "webui" / "index.html", webui)
-    (app_dir / "webui.bz2").write_bytes(bz2.compress(webui.encode("utf-8")))
+    # 平台要求 webui.bz2 是 tar.bz2 归档（postinst 用 tar -xjf 解压），不能是单文件 bz2
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w:bz2") as archive:
+        archive.add(app_dir / "webui", arcname=".")
+    (app_dir / "webui.bz2").write_bytes(buf.getvalue())
 
     write(
         app_dir / "README.md",
@@ -222,8 +263,8 @@ python3 tos-apps/gateway-kit/generate.py --app={app_id}
 """,
     )
     print("generated", app_dir)
-    for name, text in preserve.items():
-        write(app_dir / name, text)
+    for fname, text in preserve.items():
+        write(app_dir / fname, text)
     if "KIT_VERSION" not in preserve:
         core_version = (KIT / "VERSION").read_text(encoding="utf-8").strip() if (KIT / "VERSION").is_file() else "unknown"
         write(app_dir / "KIT_VERSION", f"core={core_version}\nadapter={adapter}\ngenerated={time.strftime('%Y-%m-%d')}\n")

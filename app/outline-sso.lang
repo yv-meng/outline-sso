@@ -1,181 +1,181 @@
 [zh-cn]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+descript = "Outline SSO Gateway: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [zh-hk]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+descript = "Outline SSO Gateway: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [en-us]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [fr-fr]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [de-de]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [it-it]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [es-es]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [hu-hu]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [ja-jp]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+descript = "Outline SSO Gateway: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [ko-kr]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+descript = "Outline SSO Gateway: TOS 认证网关与访问审计入口，集成 outline 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [pl-pl]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [ru-ru]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [tr-tr]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [pt-pt]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [cs-cz]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [da-dk]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [nl-nl]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [nb-no]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [sv-se]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [el-gr]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [ro-ro]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [th-th]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [vi-vn]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [id-id]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [ar-sa]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"
 
 [he-il]
-name = "KIT_VERSION"
+name = "Outline SSO Gateway"
 auth = "Awa"
-descript = "KIT_VERSION: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+descript = "Outline SSO Gateway: TOS-authenticated gateway and access audit portal for outline. Health checks and webhook events, opened as an iframe inside the TOS desktop."
 release_note = ""
 important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/outline-sso/api/webhook"

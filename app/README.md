@@ -1,4 +1,4 @@
-# KIT_VERSION
+# Outline SSO Gateway
 
 TOS 7 Deb 应用（iframe / .sock）：outline 的 TOS 认证网关、访问审计与 webhook 事件入口。
 

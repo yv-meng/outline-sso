@@ -1,9 +1,9 @@
 Package: outline-sso
-Version: 1.0.0
+Version: 1.0.1
 Section: utils
 Priority: optional
 Architecture: amd64
 Depends: python3 (>= 3.8), systemd
 Maintainer: Awa <wangzining074@gmail.com>
-Description: KIT_VERSION for TOS
+Description: Outline SSO Gateway for TOS
  TOS-authenticated gateway with access audit and webhook event capture for outline.
