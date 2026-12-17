@@ -1,0 +1,22 @@
+[Unit]
+Description=KIT_VERSION
+After=network.target
+
+[Service]
+Type=simple
+User=outline-sso
+Group=outline-sso
+ExecStart=/usr/local/outline-sso/bin/outline-sso
+Environment=DATA_DIR=/usr/local/outline-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/outline-sso/data /usr/local/outline-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target

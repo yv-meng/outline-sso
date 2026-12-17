@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+APP_ID=outline-sso
+APP_DIR=/usr/local/$APP_ID
+mkdir -p "$APP_DIR/data" "$APP_DIR/logs" /var/api
+chown -R $APP_ID:$APP_ID "$APP_DIR/data" "$APP_DIR/logs" 2>/dev/null || true
+chmod 750 "$APP_DIR/data" "$APP_DIR/logs" 2>/dev/null || true
+if command -v systemctl >/dev/null 2>&1; then systemctl daemon-reload || true; fi
+exit 0

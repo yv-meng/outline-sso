@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/outline-sso/bin/gateway_server.py --app outline-sso --adapter outline
